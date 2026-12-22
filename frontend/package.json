@@ -26,6 +26,6 @@
     "browserslist": "^4.28.9",
     "postcss": "^8.5.25",
     "tailwindcss": "^4.3.3",
-    "vite": "^6.4.3"
+    "vite": "^6.4.6"
   }
 }
